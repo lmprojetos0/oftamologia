@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agende sua consulta com nosso(a) oftalmologista em Uberaba, MG. Processo rápido e sem complicação.">
+    <title>Agendar Consulta | [Nome da Clínica]</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="agendamento.css">
+</head>
+<body class="pagina-agendamento">
+
+    <header id="cabecalho" class="cabecalho--rolado">
+        <div class="container cabecalho-interno">
+            <a href="index.html" class="logotipo" aria-label="Voltar para o início">
+                <i class="fa-solid fa-eye logotipo-icone"></i>
+                <span class="logotipo-texto">
+                    <strong>Seu Nome</strong>
+                    <small>Oftalmologista</small>
+                </span>
+            </a>
+            <a href="index.html" class="botao botao-secundario agendamento-voltar">
+                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                Voltar ao site
+            </a>
+        </div>
+    </header>
+
+    <main class="agendamento-main">
+        <div class="agendamento-layout">
+
+            <aside class="agendamento-lateral">
+                <div class="agendamento-lateral-info">
+                    <div class="agendamento-lateral-icone" aria-hidden="true">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h1 class="agendamento-lateral-titulo">Agende sua consulta</h1>
+                    <p class="agendamento-lateral-descricao">Preencha os dados abaixo e nossa equipe entrará em contato para confirmar o horário disponível.</p>
+
+                    <ul class="agendamento-beneficios">
+                        <li>
+                            <i class="fa-solid fa-check" aria-hidden="true"></i>
+                            Confirmação por e-mail ou WhatsApp
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check" aria-hidden="true"></i>
+                            Atendemos mais de 20 convênios
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check" aria-hidden="true"></i>
+                            Horários flexíveis de segunda a sábado
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check" aria-hidden="true"></i>
+                            Resposta em até 2 horas úteis
+                        </li>
+                    </ul>
+
+                    <div class="agendamento-contato-rapido">
+                        <strong>Prefere ligar?</strong>
+                        <a href="tel:+551134567890">
+                            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                            (11) 3456-7890
+                        </a>
+                        <a href="https://wa.me/5511934567890" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </aside>
+
+            <section class="agendamento-formulario-area" aria-labelledby="titulo-agendamento">
+                <div class="agendamento-progresso" role="progressbar" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1" aria-label="Progresso do agendamento">
+                    <div class="progresso-barra">
+                        <div class="progresso-preenchimento" id="progressoPreenchimento"></div>
+                    </div>
+                    <div class="progresso-etapas">
+                        <div class="progresso-etapa ativa" data-passo="1">
+                            <div class="progresso-etapa-numero" aria-hidden="true">1</div>
+                            <span>Seus dados</span>
+                        </div>
+                        <div class="progresso-etapa" data-passo="2">
+                            <div class="progresso-etapa-numero" aria-hidden="true">2</div>
+                            <span>Preferências</span>
+                        </div>
+                        <div class="progresso-etapa" data-passo="3">
+                            <div class="progresso-etapa-numero" aria-hidden="true">3</div>
+                            <span>Confirmar</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form
+                    id="formulario-agendamento"
+                    action="https://formsubmit.co/contato@oftalmologiamendes.com.br"
+                    method="POST"
+                    novalidate
+                    aria-labelledby="titulo-agendamento"
+                >
+                        <input type="hidden" name="_subject" value="Novo agendamento pelo site — [Nome da Clínica]">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+                    <div class="agendamento-passo" id="passo1" data-passo="1">
+                        <h2 class="agendamento-passo-titulo" id="titulo-agendamento">Seus dados pessoais</h2>
+                        <p class="agendamento-passo-descricao">Precisamos de algumas informações para confirmar seu agendamento.</p>
+
+                        <div class="campo-grupo">
+                            <label for="ag-nome" class="campo-rotulo">Nome completo</label>
+                            <input type="text" id="ag-nome" name="nome" class="campo-entrada" placeholder="Nome e sobrenome" autocomplete="name" maxlength="80">
+                            <span class="campo-erro" id="ag-erro-nome" aria-live="polite"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="ag-email" class="campo-rotulo">E-mail</label>
+                            <input type="email" id="ag-email" name="email" class="campo-entrada" placeholder="seuemail@exemplo.com" autocomplete="email">
+                            <span class="campo-erro" id="ag-erro-email" aria-live="polite"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="ag-telefone" class="campo-rotulo">Telefone / WhatsApp</label>
+                            <input type="tel" id="ag-telefone" name="telefone" class="campo-entrada" placeholder="(11) 99999-9999" autocomplete="tel" inputmode="tel" maxlength="15">
+                            <span class="campo-erro" id="ag-erro-telefone" aria-live="polite"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="ag-paciente" class="campo-rotulo">O paciente é</label>
+                            <select id="ag-paciente" name="paciente" class="campo-entrada campo-select">
+                                <option value="">Selecione uma opção</option>
+                                <option value="Eu mesmo">Eu mesmo</option>
+                                <option value="Filho(a) menor de 18 anos">Filho(a) menor de 18 anos</option>
+                                <option value="Cônjuge / Companheiro(a)">Cônjuge / Companheiro(a)</option>
+                                <option value="Pai ou mãe">Pai ou mãe</option>
+                                <option value="Outro familiar">Outro familiar</option>
+                            </select>
+                            <span class="campo-erro" id="ag-erro-paciente" aria-live="polite"></span>
+                        </div>
+
+                        <div class="agendamento-acoes">
+                            <div></div>
+                            <button type="button" class="botao botao-primario" id="btn-avancar-1">
+                                Continuar
+                                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="agendamento-passo agendamento-passo--oculto" id="passo2" data-passo="2">
+                        <h2 class="agendamento-passo-titulo">Preferências de atendimento</h2>
+                        <p class="agendamento-passo-descricao">Escolha o serviço e indique sua disponibilidade. Faremos o possível para encaixá-lo no melhor horário.</p>
+
+                        <div class="campo-grupo">
+                            <label for="ag-servico" class="campo-rotulo">Serviço desejado</label>
+                            <select id="ag-servico" name="servico" class="campo-entrada campo-select">
+                                <option value="">Selecione o serviço</option>
+                                <option value="Consulta de rotina">Consulta de rotina</option>
+                                <option value="Exame completo de vista">Exame completo de vista</option>
+                                <option value="Avaliação de glaucoma">Avaliação de glaucoma</option>
+                                <option value="Avaliação de catarata">Avaliação de catarata</option>
+                                <option value="Adaptação de lentes de contato">Adaptação de lentes de contato</option>
+                                <option value="Consulta pediátrica (crianças)">Consulta pediátrica (crianças)</option>
+                                <option value="Avaliação para cirurgia a laser">Avaliação para cirurgia a laser</option>
+                                <option value="Outro / Não sei ao certo">Outro / Não sei ao certo</option>
+                            </select>
+                            <span class="campo-erro" id="ag-erro-servico" aria-live="polite"></span>
+                        </div>
+
+                        <div class="campo-linha-dupla">
+                            <div class="campo-grupo">
+                                <label for="ag-data" class="campo-rotulo">Data preferida</label>
+                                <input type="date" id="ag-data" name="data_preferida" class="campo-entrada">
+                                <span class="campo-erro" id="ag-erro-data" aria-live="polite"></span>
+                            </div>
+                            <div class="campo-grupo">
+                                <label class="campo-rotulo">Período preferido</label>
+                                <div class="campo-periodo" role="group" aria-label="Período preferido">
+                                    <label class="periodo-opcao">
+                                        <input type="radio" name="periodo" value="Manhã (8h–12h)">
+                                        <span>
+                                            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+                                            Manhã
+                                        </span>
+                                    </label>
+                                    <label class="periodo-opcao">
+                                        <input type="radio" name="periodo" value="Tarde (13h–18h)">
+                                        <span>
+                                            <i class="fa-solid fa-cloud-sun" aria-hidden="true"></i>
+                                            Tarde
+                                        </span>
+                                    </label>
+                                    <label class="periodo-opcao">
+                                        <input type="radio" name="periodo" value="Qualquer horário">
+                                        <span>
+                                            <i class="fa-solid fa-clock" aria-hidden="true"></i>
+                                            Qualquer
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="ag-convenio" class="campo-rotulo">Convênio</label>
+                            <select id="ag-convenio" name="convenio" class="campo-entrada campo-select">
+                                <option value="">Selecione seu convênio</option>
+                                <option value="Particular (sem convênio)">Particular (sem convênio)</option>
+                                <option value="Unimed">Unimed</option>
+                                <option value="Amil">Amil</option>
+                                <option value="SulAmérica">SulAmérica</option>
+                                <option value="Bradesco Saúde">Bradesco Saúde</option>
+                                <option value="Porto Seguro Saúde">Porto Seguro Saúde</option>
+                                <option value="Hapvida">Hapvida</option>
+                                <option value="NotreDame Intermédica">NotreDame Intermédica</option>
+                                <option value="Outro convênio">Outro convênio</option>
+                            </select>
+                            <span class="campo-erro" id="ag-erro-convenio" aria-live="polite"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="ag-observacoes" class="campo-rotulo">
+                                Observações
+                                <span class="campo-opcional">(opcional)</span>
+                            </label>
+                            <textarea id="ag-observacoes" name="observacoes" class="campo-entrada campo-textarea" rows="3" placeholder="Descreva sintomas, dúvidas ou informações relevantes para a consulta."></textarea>
+                        </div>
+
+                        <div class="agendamento-acoes">
+                            <button type="button" class="botao botao-secundario" id="btn-voltar-2">
+                                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                                Voltar
+                            </button>
+                            <button type="button" class="botao botao-primario" id="btn-avancar-2">
+                                Revisar pedido
+                                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="agendamento-passo agendamento-passo--oculto" id="passo3" data-passo="3">
+                        <h2 class="agendamento-passo-titulo">Confirme seu agendamento</h2>
+                        <p class="agendamento-passo-descricao">Revise os dados abaixo e, se estiver tudo certo, clique em enviar para finalizarmos.</p>
+
+                        <div class="resumo-agendamento" id="resumoAgendamento" aria-label="Resumo do agendamento"></div>
+
+                        <div class="agendamento-aviso-confirmacao">
+                            <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                            <p>Após o envio, nossa equipe entrará em contato em até <strong>2 horas úteis</strong> para confirmar o horário exato.</p>
+                        </div>
+
+                        <div class="campo-grupo campo-lgpd">
+                            <label class="lgpd-label">
+                                <input type="checkbox" id="ag-lgpd" name="lgpd_aceito" value="Sim">
+                                <span>Li e concordo com a <a href="politica-de-privacidade.html" target="_blank" rel="noopener noreferrer">Política de Privacidade</a> e autorizo a clínica a utilizar meus dados para fins de agendamento de consulta.</span>
+                            </label>
+                            <span class="campo-erro" id="ag-erro-lgpd" role="alert" aria-live="polite"></span>
+                        </div>
+
+                        <div class="agendamento-acoes">
+                            <button type="button" class="botao botao-secundario" id="btn-voltar-3">
+                                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                                Editar
+                            </button>
+                            <button type="submit" class="botao botao-primario" id="btn-enviar-agendamento">
+                                <span id="btn-enviar-texto">Confirmar agendamento</span>
+                                <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+                            </button>
+                        </div>
+
+                        <p class="formulario-aviso" id="ag-aviso" role="alert" aria-live="polite"></p>
+                    </div>
+
+                    <div class="agendamento-passo agendamento-passo--oculto" id="passo-sucesso">
+                        <div class="agendamento-sucesso">
+                            <div class="agendamento-sucesso-icone" aria-hidden="true">
+                                <i class="fa-solid fa-circle-check"></i>
+                            </div>
+                            <h2>Pedido enviado com sucesso!</h2>
+                            <p>Recebemos sua solicitação de agendamento. Nossa equipe vai entrar em contato pelo telefone ou e-mail informado em até <strong>2 horas úteis</strong> para confirmar o horário.</p>
+                            <div class="agendamento-sucesso-acoes">
+                                <a href="index.html" class="botao botao-primario">
+                                    <i class="fa-solid fa-house" aria-hidden="true"></i>
+                                    Voltar ao site
+                                </a>
+                                <a href="https://wa.me/5511934567890" id="btn-sucesso-whatsapp" class="botao botao-secundario" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                                    Falar pelo WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="agendamento.js"></script>
+</body>
+</html>

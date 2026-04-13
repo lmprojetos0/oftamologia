@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog de saúde ocular do [Nome da Clínica]. Artigos escritos pelo(a) Seu Nome com dicas práticas e informações confiáveis sobre cuidado com os olhos.">
+    <meta property="og:title" content="Blog | [Nome da Clínica]">
+    <meta property="og:description" content="Informações confiáveis sobre saúde ocular, escritas pelo(a) Seu Nome.">
+    <meta property="og:type" content="website">
+    <title>Blog | [Nome da Clínica]</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+
+    <header id="cabecalho" class="cabecalho--rolado">
+        <div class="container cabecalho-interno">
+            <a href="../index.html" class="logotipo" aria-label="Voltar para o início">
+                <i class="fa-solid fa-eye logotipo-icone"></i>
+                <span class="logotipo-texto">
+                    <strong>Seu Nome</strong>
+                    <small>Oftalmologista</small>
+                </span>
+            </a>
+            <nav id="blog-navegacao" aria-label="Navegação secundária">
+                <div class="blog-nav-links">
+                    <a href="../index.html" class="link-menu">Início</a>
+                    <a href="../index.html#especialidades" class="link-menu">Especialidades</a>
+                    <a href="../index.html#contato" class="link-menu">Contato</a>
+                </div>
+            </nav>
+            <a href="../agendamento.html" class="botao botao-primario botao-cabecalho">
+                <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+                Agendar Consulta
+            </a>
+            <button id="blog-btn-menu" class="botao-hamburger" aria-label="Abrir menu" aria-expanded="false">
+                <span class="linha-hamburger"></span>
+                <span class="linha-hamburger"></span>
+                <span class="linha-hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="blog-hero">
+            <div class="container blog-hero-conteudo">
+                <nav class="breadcrumb" aria-label="Você está em">
+                    <ol class="breadcrumb-lista">
+                        <li><a href="../index.html">Início</a></li>
+                        <li aria-current="page">Blog</li>
+                    </ol>
+                </nav>
+                <span class="secao-etiqueta">Saúde Ocular em Foco</span>
+                <h1 class="blog-hero-titulo">Blog do(a) Seu Nome</h1>
+                <p class="blog-hero-descricao">Artigos simples, honestos e baseados em evidências sobre como cuidar bem da sua visão — para você e toda a família.</p>
+            </div>
+        </section>
+
+        <section class="blog-conteudo">
+            <div class="container blog-grade-principal">
+
+                <div class="blog-artigos">
+
+                    <article class="blog-card" itemscope itemtype="https://schema.org/Article">
+                        <a href="miopia-em-criancas.html" class="blog-card-link" tabindex="-1" aria-hidden="true">
+                            <div class="blog-card-imagem">
+                                <img
+                                    src="https://placehold.co/680x380/DBEAFE/1D4ED8?text=Imagem"
+                                    alt="Criança usando óculos enquanto lê um livro"
+                                    width="680"
+                                    height="380"
+                                    loading="lazy"
+                                    itemprop="image"
+                                >
+                            </div>
+                        </a>
+                        <div class="blog-card-corpo">
+                            <div class="blog-card-meta">
+                                <span class="blog-tag">Miopia</span>
+                                <time datetime="2026-03-15" itemprop="datePublished">15 de março de 2026</time>
+                                <span class="blog-tempo-leitura">
+                                    <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                                    6 min de leitura
+                                </span>
+                            </div>
+                            <h2 class="blog-card-titulo" itemprop="headline">
+                                <a href="miopia-em-criancas.html">Miopia em crianças: como identificar os sinais e o que fazer</a>
+                            </h2>
+                            <p class="blog-card-resumo" itemprop="description">
+                                Seu filho franze os olhos para ver a lousa? Senta muito perto da TV? Pode ser miopia — e quanto antes for identificada, melhor para o desenvolvimento e o aprendizado da criança.
+                            </p>
+                            <div class="blog-card-rodape">
+                                <div class="blog-autor" itemprop="author" itemscope itemtype="https://schema.org/Person">
+                                    <img src="https://placehold.co/36x36/DBEAFE/1D4ED8?text=Imagem" alt="Seu Nome" width="36" height="36" loading="lazy">
+                                    <span itemprop="name">Seu Nome</span>
+                                </div>
+                                <a href="miopia-em-criancas.html" class="blog-ler-mais">
+                                    Ler artigo
+                                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" itemscope itemtype="https://schema.org/Article">
+                        <a href="o-que-e-catarata.html" class="blog-card-link" tabindex="-1" aria-hidden="true">
+                            <div class="blog-card-imagem">
+                                <img
+                                    src="https://placehold.co/680x380/DBEAFE/1D4ED8?text=Imagem"
+                                    alt="Idoso com visão embaçada representando a catarata"
+                                    width="680"
+                                    height="380"
+                                    loading="lazy"
+                                    itemprop="image"
+                                >
+                            </div>
+                        </a>
+                        <div class="blog-card-corpo">
+                            <div class="blog-card-meta">
+                                <span class="blog-tag">Catarata</span>
+                                <time datetime="2026-02-20" itemprop="datePublished">20 de fevereiro de 2026</time>
+                                <span class="blog-tempo-leitura">
+                                    <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                                    7 min de leitura
+                                </span>
+                            </div>
+                            <h2 class="blog-card-titulo" itemprop="headline">
+                                <a href="o-que-e-catarata.html">O que é catarata e quando chega a hora de operar?</a>
+                            </h2>
+                            <p class="blog-card-resumo" itemprop="description">
+                                A catarata é uma das principais causas de cegueira no mundo — mas tem cura. Entenda como ela se desenvolve, quais são os sinais de alerta e quando a cirurgia é realmente indicada.
+                            </p>
+                            <div class="blog-card-rodape">
+                                <div class="blog-autor" itemprop="author" itemscope itemtype="https://schema.org/Person">
+                                    <img src="https://placehold.co/36x36/DBEAFE/1D4ED8?text=Imagem" alt="Seu Nome" width="36" height="36" loading="lazy">
+                                    <span itemprop="name">Seu Nome</span>
+                                </div>
+                                <a href="o-que-e-catarata.html" class="blog-ler-mais">
+                                    Ler artigo
+                                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" itemscope itemtype="https://schema.org/Article">
+                        <a href="prevencao-do-glaucoma.html" class="blog-card-link" tabindex="-1" aria-hidden="true">
+                            <div class="blog-card-imagem">
+                                <img
+                                    src="https://placehold.co/680x380/DBEAFE/1D4ED8?text=Imagem"
+                                    alt="Exame oftalmológico para detecção do glaucoma"
+                                    width="680"
+                                    height="380"
+                                    loading="lazy"
+                                    itemprop="image"
+                                >
+                            </div>
+                        </a>
+                        <div class="blog-card-corpo">
+                            <div class="blog-card-meta">
+                                <span class="blog-tag">Glaucoma</span>
+                                <time datetime="2026-01-10" itemprop="datePublished">10 de janeiro de 2026</time>
+                                <span class="blog-tempo-leitura">
+                                    <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                                    8 min de leitura
+                                </span>
+                            </div>
+                            <h2 class="blog-card-titulo" itemprop="headline">
+                                <a href="prevencao-do-glaucoma.html">Glaucoma: a doença silenciosa que pode roubar sua visão sem avisar</a>
+                            </h2>
+                            <p class="blog-card-resumo" itemprop="description">
+                                O glaucoma não dói, não dá sinais claros no início — e quando a pessoa percebe, parte da visão já foi perdida. Saiba como se proteger e por que o exame anual pode mudar tudo.
+                            </p>
+                            <div class="blog-card-rodape">
+                                <div class="blog-autor" itemprop="author" itemscope itemtype="https://schema.org/Person">
+                                    <img src="https://placehold.co/36x36/DBEAFE/1D4ED8?text=Imagem" alt="Seu Nome" width="36" height="36" loading="lazy">
+                                    <span itemprop="name">Seu Nome</span>
+                                </div>
+                                <a href="prevencao-do-glaucoma.html" class="blog-ler-mais">
+                                    Ler artigo
+                                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <aside class="blog-sidebar">
+                    <div class="sidebar-bloco">
+                        <h3 class="sidebar-titulo">Sobre o autor</h3>
+                        <div class="sidebar-autor">
+                            <img src="https://placehold.co/80x80/DBEAFE/1D4ED8?text=Imagem" alt="Seu Nome" width="80" height="80" loading="lazy">
+                            <strong>Seu Nome</strong>
+                            <span>Oftalmologista · CRM 00.000/UF</span>
+                            <p>Especialista com mais de 15 anos de experiência, comprometido com uma medicina clara, humana e baseada em evidências.</p>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-bloco">
+                        <h3 class="sidebar-titulo">Categorias</h3>
+                        <ul class="sidebar-categorias">
+                            <li><a href="#"><i class="fa-solid fa-glasses" aria-hidden="true"></i> Miopia e Hipermetropia</a></li>
+                            <li><a href="#"><i class="fa-solid fa-sun" aria-hidden="true"></i> Catarata</a></li>
+                            <li><a href="#"><i class="fa-solid fa-droplet" aria-hidden="true"></i> Glaucoma</a></li>
+                            <li><a href="#"><i class="fa-solid fa-child" aria-hidden="true"></i> Saúde Ocular Infantil</a></li>
+                            <li><a href="#"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Cirurgias</a></li>
+                            <li><a href="#"><i class="fa-solid fa-eye" aria-hidden="true"></i> Prevenção</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-bloco sidebar-bloco--cta">
+                        <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+                        <h3>Cuide da sua visão</h3>
+                        <p>Consultas de rotina são a melhor prevenção. Agende a sua com Seu Nome.</p>
+                        <a href="../agendamento.html" class="botao botao-primario">Agendar agora</a>
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="rodape">
+        <div class="container rodape-grade">
+            <div class="rodape-marca">
+                <a href="../index.html" class="logotipo logotipo-rodape">
+                    <i class="fa-solid fa-eye logotipo-icone"></i>
+                    <span class="logotipo-texto">
+                        <strong>Seu Nome</strong>
+                        <small>Oftalmologista</small>
+                    </span>
+                </a>
+                <p class="rodape-descricao">Cuidando da sua visão com dedicação, tecnologia e muito carinho.</p>
+                <div class="redes-sociais">
+                    <a href="#" class="rede-social" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="rede-social" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://wa.me/551134567890" class="rede-social" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="rodape-links">
+                <h4 class="rodape-titulo">Links Rápidos</h4>
+                <ul class="rodape-lista">
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="../index.html#sobre">Sobre o Médico</a></li>
+                    <li><a href="../index.html#especialidades">Especialidades</a></li>
+                    <li><a href="../agendamento.html">Agendar Consulta</a></li>
+                    <li><a href="../index.html#contato">Contato</a></li>
+                </ul>
+            </div>
+            <div class="rodape-contato">
+                <h4 class="rodape-titulo">Contato</h4>
+                <address class="rodape-endereco">
+                    <p><i class="fa-solid fa-location-dot"></i> [Rua e número] — Uberaba, MG</p>
+                    <p><i class="fa-solid fa-phone"></i> <a href="tel:+551134567890">(11) 3456-7890</a></p>
+                    <p><i class="fa-solid fa-envelope"></i> <a href="mailto:contato@oftalmologiamendes.com.br">contato@oftalmologiamendes.com.br</a></p>
+                </address>
+            </div>
+        </div>
+        <div class="rodape-inferior">
+            <div class="container">
+                <p>© 2026 [Nome da Clínica] — Seu Nome CRM 00.000/UF. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="blog-nav.js"></script>
+</body>
+</html>

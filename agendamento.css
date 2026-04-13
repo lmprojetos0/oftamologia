@@ -1,0 +1,561 @@
+.pagina-agendamento {
+    background: var(--cor-fundo);
+}
+
+.agendamento-main {
+    min-height: 100vh;
+    padding-top: var(--altura-cabecalho);
+}
+
+.agendamento-layout {
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    min-height: calc(100vh - var(--altura-cabecalho));
+}
+
+.agendamento-lateral {
+    background: linear-gradient(160deg, var(--cor-principal) 0%, #1D4ED8 100%);
+    color: var(--cor-branco);
+    padding: 56px 40px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.agendamento-lateral-info {
+    position: sticky;
+    top: calc(var(--altura-cabecalho) + 32px);
+}
+
+.agendamento-lateral-icone {
+    width: 56px;
+    height: 56px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: var(--raio-pequeno);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: 28px;
+}
+
+.agendamento-lateral-titulo {
+    font-family: var(--fonte-titulo);
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 16px;
+}
+
+.agendamento-lateral-descricao {
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    opacity: 0.85;
+    margin-bottom: 36px;
+}
+
+.agendamento-beneficios {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 40px;
+}
+
+.agendamento-beneficios li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 0.9375rem;
+    opacity: 0.9;
+}
+
+.agendamento-beneficios i {
+    color: #4ADE80;
+    flex-shrink: 0;
+    margin-top: 3px;
+    font-size: 0.875rem;
+}
+
+.agendamento-contato-rapido {
+    padding-top: 28px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.agendamento-contato-rapido strong {
+    display: block;
+    font-size: 0.875rem;
+    opacity: 0.7;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.agendamento-contato-rapido a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--cor-branco);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    margin-right: 20px;
+    opacity: 0.9;
+    transition: var(--transicao);
+}
+
+.agendamento-contato-rapido a:hover {
+    opacity: 1;
+}
+
+.agendamento-formulario-area {
+    padding: 56px 64px;
+    max-width: 720px;
+}
+
+.agendamento-voltar {
+    font-size: 0.875rem;
+    padding: 9px 20px;
+}
+
+
+/* ============================
+   BARRA DE PROGRESSO
+   ============================ */
+
+.agendamento-progresso {
+    margin-bottom: 48px;
+}
+
+.progresso-barra {
+    height: 4px;
+    background: var(--cor-cinza-claro);
+    border-radius: var(--raio-circular);
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.progresso-preenchimento {
+    height: 100%;
+    background: linear-gradient(90deg, var(--cor-principal), var(--cor-destaque));
+    border-radius: var(--raio-circular);
+    width: 0%;
+    transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.progresso-etapas {
+    display: flex;
+    gap: 0;
+    justify-content: space-between;
+}
+
+.progresso-etapa {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--cor-cinza);
+    transition: var(--transicao);
+}
+
+.progresso-etapa-numero {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--cor-cinza-claro);
+    color: var(--cor-cinza);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.875rem;
+    font-weight: 700;
+    transition: var(--transicao);
+    flex-shrink: 0;
+}
+
+.progresso-etapa.ativa {
+    color: var(--cor-principal);
+}
+
+.progresso-etapa.ativa .progresso-etapa-numero {
+    background: var(--cor-principal);
+    color: var(--cor-branco);
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.18);
+}
+
+.progresso-etapa.concluida .progresso-etapa-numero {
+    background: var(--cor-sucesso);
+    color: var(--cor-branco);
+}
+
+.progresso-etapa.concluida .progresso-etapa-numero::before {
+    content: '\f00c';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+}
+
+
+/* ============================
+   PASSOS DO FORMULÁRIO
+   ============================ */
+
+.agendamento-passo {
+    animation: entrar 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.agendamento-passo--oculto {
+    display: none;
+}
+
+@keyframes entrar {
+    from { opacity: 0; transform: translateX(20px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+.agendamento-passo-titulo {
+    font-family: var(--fonte-titulo);
+    font-size: 1.625rem;
+    font-weight: 700;
+    color: var(--cor-texto);
+    margin-bottom: 8px;
+}
+
+.agendamento-passo-descricao {
+    font-size: 0.9375rem;
+    color: var(--cor-texto-suave);
+    margin-bottom: 36px;
+    line-height: 1.65;
+}
+
+.campo-linha-dupla {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.campo-select {
+    cursor: pointer;
+}
+
+.campo-periodo {
+    display: flex;
+    gap: 10px;
+}
+
+.periodo-opcao {
+    flex: 1;
+    cursor: pointer;
+}
+
+.periodo-opcao input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.periodo-opcao span {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 8px;
+    border: 1.5px solid var(--cor-cinza-claro);
+    border-radius: var(--raio-pequeno);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--cor-texto-suave);
+    text-align: center;
+    transition: var(--transicao);
+    background: var(--cor-branco);
+    cursor: pointer;
+}
+
+.periodo-opcao span i {
+    font-size: 1.125rem;
+    color: var(--cor-cinza);
+    transition: var(--transicao);
+}
+
+.periodo-opcao input:checked + span {
+    border-color: var(--cor-principal);
+    background: var(--cor-principal-claro);
+    color: var(--cor-principal);
+}
+
+.periodo-opcao input:checked + span i {
+    color: var(--cor-principal);
+}
+
+.periodo-opcao span:hover {
+    border-color: var(--cor-principal);
+    background: var(--cor-principal-claro);
+}
+
+.agendamento-acoes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 36px;
+    padding-top: 28px;
+    border-top: 1px solid var(--cor-cinza-claro);
+}
+
+
+/* ============================
+   RESUMO DO PASSO 3
+   ============================ */
+
+.resumo-agendamento {
+    background: var(--cor-fundo);
+    border-radius: var(--raio-medio);
+    border: 1px solid var(--cor-cinza-claro);
+    padding: 28px 32px;
+    margin-bottom: 28px;
+}
+
+.resumo-lista {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+}
+
+.resumo-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--cor-cinza-claro);
+}
+
+.resumo-item:nth-last-child(-n+2) {
+    border-bottom: none;
+}
+
+.resumo-rotulo {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--cor-cinza);
+}
+
+.resumo-valor {
+    font-size: 0.9375rem;
+    color: var(--cor-texto);
+    font-weight: 500;
+}
+
+.agendamento-aviso-confirmacao {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: var(--cor-principal-claro);
+    border: 1px solid var(--cor-principal-medio);
+    border-radius: var(--raio-pequeno);
+    padding: 16px 20px;
+    margin-bottom: 4px;
+}
+
+.agendamento-aviso-confirmacao i {
+    color: var(--cor-principal);
+    font-size: 1rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.agendamento-aviso-confirmacao p {
+    font-size: 0.9rem;
+    color: var(--cor-texto-suave);
+    line-height: 1.65;
+}
+
+
+/* ============================
+   TELA DE SUCESSO
+   ============================ */
+
+.agendamento-sucesso {
+    text-align: center;
+    padding: 48px 0;
+}
+
+.agendamento-sucesso-icone {
+    font-size: 4rem;
+    color: var(--cor-sucesso);
+    margin-bottom: 24px;
+    animation: surgirIcone 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes surgirIcone {
+    from { opacity: 0; transform: scale(0.4); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.agendamento-sucesso h2 {
+    font-family: var(--fonte-titulo);
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: var(--cor-texto);
+    margin-bottom: 16px;
+}
+
+.agendamento-sucesso p {
+    font-size: 1rem;
+    color: var(--cor-texto-suave);
+    line-height: 1.7;
+    max-width: 440px;
+    margin: 0 auto 36px;
+}
+
+.agendamento-sucesso-acoes {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+/* ============================
+   RESPONSIVIDADE
+   ============================ */
+
+@media (max-width: 1100px) {
+    .agendamento-layout {
+        grid-template-columns: 300px 1fr;
+    }
+
+    .agendamento-formulario-area {
+        padding: 40px 40px;
+    }
+}
+
+@media (max-width: 900px) {
+    .agendamento-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .agendamento-lateral {
+        padding: 40px 24px;
+    }
+
+    .agendamento-lateral-info {
+        position: static;
+    }
+
+    .agendamento-beneficios,
+    .agendamento-contato-rapido {
+        display: none;
+    }
+
+    .agendamento-formulario-area {
+        padding: 40px 24px;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .campo-linha-dupla {
+        grid-template-columns: 1fr;
+    }
+
+    .resumo-lista {
+        grid-template-columns: 1fr;
+    }
+
+    .resumo-item:nth-last-child(-n+2) {
+        border-bottom: 1px solid var(--cor-cinza-claro);
+    }
+
+    .resumo-item:last-child {
+        border-bottom: none;
+    }
+
+    .agendamento-acoes {
+        flex-direction: column-reverse;
+        gap: 12px;
+    }
+
+    .agendamento-acoes .botao {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .progresso-etapa span {
+        display: none;
+    }
+}
+
+
+/* ============================
+   CAMPO DICA (helper text)
+   ============================ */
+
+.campo-dica {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.8rem;
+    color: var(--cor-cinza);
+    margin-top: 6px;
+    line-height: 1.4;
+}
+
+
+/* ============================
+   LGPD — CONSENTIMENTO
+   ============================ */
+
+.campo-lgpd {
+    background: var(--cor-principal-claro);
+    border: 1.5px solid var(--cor-principal-medio);
+    border-radius: var(--raio-pequeno);
+    padding: 16px 20px;
+    margin-top: 4px;
+    margin-bottom: 8px;
+    transition: border-color 0.2s;
+}
+
+.campo-lgpd.invalido {
+    border-color: var(--cor-erro);
+    background: #FEF2F2;
+}
+
+.lgpd-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+.lgpd-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    margin-top: 2px;
+    accent-color: var(--cor-principal);
+    cursor: pointer;
+}
+
+.lgpd-label a {
+    color: var(--cor-principal);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.lgpd-label a:hover {
+    color: var(--cor-destaque);
+}
+
+@media (max-width: 600px) {
+    .campo-lgpd {
+        padding: 14px 16px;
+    }
+
+    .lgpd-label {
+        font-size: 0.85rem;
+    }
+}
+
